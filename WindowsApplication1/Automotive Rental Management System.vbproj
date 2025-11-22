@@ -1,0 +1,683 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{F4132635-B0D3-46BF-8E4B-788BF7C011D4}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>WindowsApplication1.My.MyApplication</StartupObject>
+    <RootNamespace>WindowsApplication1</RootNamespace>
+    <AssemblyName>WindowsApplication1</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>false</MapFileExtensions>
+    <ApplicationRevision>1</ApplicationRevision>
+    <ApplicationVersion>2.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>WindowsApplication1.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>WindowsApplication1.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>184FFB34AACD74351364F86EF19662216F675CAC</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>WindowsApplication1_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>CmRentals.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AxShockwaveFlashObjects, Version=1.0.0.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="Guna.UI">
+      <HintPath>..\..\..\..\..\Downloads\Guna_UI_Framework_Ultimate_v2.0.0.1\Guna_UI_Framework_Ultimate_v2.0.0.1\Guna.UI-Framework-Lib-master\Guna.UI WinForms\.net 4.0\Guna.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Guna.UI2">
+      <HintPath>..\..\..\..\..\Downloads\Guna_UI_Framework_Ultimate_v2.0.0.1\Guna_UI_Framework_Ultimate_v2.0.0.1\Guna.UI-Framework-Lib-master\Guna.UI2 WinForms\.net 4.0\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="MessagingToolkit.QRCode">
+      <HintPath>..\..\..\..\..\CRUD using QR &amp; Bar Code + GUNA\MessagingToolkit.QRCode.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic.PowerPacks.Vs, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CarRentalDataSet.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CarRentalDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="CRUDForm\FrmCarsCRUD.Designer.vb">
+      <DependentUpon>FrmCarsCRUD.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CRUDForm\FrmCarsCRUD.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CRUDForm\FrmCustomerCRUD.Designer.vb">
+      <DependentUpon>FrmCustomerCRUD.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CRUDForm\FrmCustomerCRUD.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DataSet.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Login\ForgotPassword.Designer.vb">
+      <DependentUpon>ForgotPassword.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Login\ForgotPassword.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\Rental.vb" />
+    <Compile Include="Side Form\frmQR.Designer.vb">
+      <DependentUpon>frmQR.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Side Form\frmQR.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login\test.Designer.vb">
+      <DependentUpon>test.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Login\test.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Side Form\ScanSuccess.Designer.vb">
+      <DependentUpon>ScanSuccess.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Side Form\ScanSuccess.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Side Form\ShowFace.Designer.vb">
+      <DependentUpon>ShowFace.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Side Form\ShowFace.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Side Form\ShowID.Designer.vb">
+      <DependentUpon>ShowID.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Side Form\ShowID.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Side Form\ShowVehicle.Designer.vb">
+      <DependentUpon>ShowVehicle.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Side Form\ShowVehicle.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Module\SettingsModule.vb" />
+    <Compile Include="Module\SidebarHelper.vb" />
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ReportDataset.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ReportDataset.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Report\TableReport.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>TableReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Settings.vb" />
+    <Compile Include="Tabs\FrmCustomer2Find.Designer.vb">
+      <DependentUpon>FrmCustomer2Find.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Tabs\FrmCustomer2Find.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tabs\FrmCustomers2.Designer.vb">
+      <DependentUpon>FrmCustomers2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Tabs\FrmCustomers2.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tabs\frmDashboard.Designer.vb">
+      <DependentUpon>frmDashboard.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Tabs\frmDashboard.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tabs\FrmNewRental.Designer.vb">
+      <DependentUpon>FrmNewRental.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Tabs\FrmNewRental.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\FrmReports.Designer.vb">
+      <DependentUpon>FrmReports.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Report\FrmReports.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tabs\FrmRecycleBin.Designer.vb">
+      <DependentUpon>FrmRecycleBin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Tabs\FrmRecycleBin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tabs\FrmReturnCar.Designer.vb">
+      <DependentUpon>FrmReturnCar.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Tabs\FrmReturnCar.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tabs\FrmReturnCarCancel.Designer.vb">
+      <DependentUpon>FrmReturnCarCancel.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Tabs\FrmReturnCarCancel.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Side Form\ShowRentedVehicle.Designer.vb">
+      <DependentUpon>ShowRentedVehicle.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Side Form\ShowRentedVehicle.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tabs\FrmReturnCarSettings.Designer.vb">
+      <DependentUpon>FrmReturnCarSettings.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Tabs\FrmReturnCarSettings.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tabs\frmTransition.Designer.vb">
+      <DependentUpon>frmTransition.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Tabs\frmTransition.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login\LoadingScreen.Designer.vb">
+      <DependentUpon>LoadingScreen.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Login\LoadingScreen.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login\LoginForm.Designer.vb">
+      <DependentUpon>LoginForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Login\LoginForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Module\Connection.vb" />
+    <Compile Include="Module\Utilities.vb" />
+    <Compile Include="Tabs\FrmVehicles.Designer.vb">
+      <DependentUpon>FrmVehicles.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Tabs\FrmVehicles.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tabs\FrmVehiclesFind.Designer.vb">
+      <DependentUpon>FrmVehiclesFind.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Tabs\FrmVehiclesFind.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tabs\NewRentalCustomer.Designer.vb">
+      <DependentUpon>NewRentalCustomer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Tabs\NewRentalCustomer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tabs\NewRentalVehicle.Designer.vb">
+      <DependentUpon>NewRentalVehicle.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Tabs\NewRentalVehicle.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tabs\RentalDetails.Designer.vb">
+      <DependentUpon>RentalDetails.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Tabs\RentalDetails.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User Dashboard\ActiveSideBar.Designer.vb">
+      <DependentUpon>ActiveSideBar.vb</DependentUpon>
+    </Compile>
+    <Compile Include="User Dashboard\ActiveSideBar.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User Dashboard\NotificationPopup.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="User Dashboard\Client.Designer.vb">
+      <DependentUpon>Client.vb</DependentUpon>
+    </Compile>
+    <Compile Include="User Dashboard\Client.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Module\LoginModule.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="User Dashboard\Main.designer.vb">
+      <DependentUpon>Main.vb</DependentUpon>
+    </Compile>
+    <Compile Include="User Dashboard\Main.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User Dashboard\Settings.Designer.vb">
+      <DependentUpon>Settings.vb</DependentUpon>
+    </Compile>
+    <Compile Include="User Dashboard\Settings.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User Dashboard\SettingsAdmin.Designer.vb">
+      <DependentUpon>SettingsAdmin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="User Dashboard\SettingsAdmin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User Dashboard\SettingsTabAccount.Designer.vb">
+      <DependentUpon>SettingsTabAccount.vb</DependentUpon>
+    </Compile>
+    <Compile Include="User Dashboard\SettingsTabAccount.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User Dashboard\SettingsTabBackup.Designer.vb">
+      <DependentUpon>SettingsTabBackup.vb</DependentUpon>
+    </Compile>
+    <Compile Include="User Dashboard\SettingsTabBackup.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User Dashboard\SettingsTabLoginAttempts.Designer.vb">
+      <DependentUpon>SettingsTabLoginAttempts.vb</DependentUpon>
+    </Compile>
+    <Compile Include="User Dashboard\SettingsTabLoginAttempts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User Dashboard\SettingsTabLogs.Designer.vb">
+      <DependentUpon>SettingsTabLogs.vb</DependentUpon>
+    </Compile>
+    <Compile Include="User Dashboard\SettingsTabLogs.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User Dashboard\TermsAndConditions.Designer.vb">
+      <DependentUpon>TermsAndConditions.vb</DependentUpon>
+    </Compile>
+    <Compile Include="User Dashboard\TermsAndConditions.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="CRUDForm\FrmCarsCRUD.resx">
+      <DependentUpon>FrmCarsCRUD.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CRUDForm\FrmCustomerCRUD.resx">
+      <DependentUpon>FrmCustomerCRUD.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login\ForgotPassword.resx">
+      <DependentUpon>ForgotPassword.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Side Form\frmQR.resx">
+      <DependentUpon>frmQR.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login\test.resx">
+      <DependentUpon>test.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Side Form\ScanSuccess.resx">
+      <DependentUpon>ScanSuccess.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Side Form\ShowFace.resx">
+      <DependentUpon>ShowFace.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Side Form\ShowID.resx">
+      <DependentUpon>ShowID.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Side Form\ShowVehicle.resx">
+      <DependentUpon>ShowVehicle.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\TableReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TableReport.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tabs\FrmCustomer2Find.resx">
+      <DependentUpon>FrmCustomer2Find.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tabs\FrmCustomers2.resx">
+      <DependentUpon>FrmCustomers2.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tabs\frmDashboard.resx">
+      <DependentUpon>frmDashboard.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tabs\FrmNewRental.resx">
+      <DependentUpon>FrmNewRental.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\FrmReports.resx">
+      <DependentUpon>FrmReports.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tabs\FrmRecycleBin.resx">
+      <DependentUpon>FrmRecycleBin.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tabs\FrmReturnCar.resx">
+      <DependentUpon>FrmReturnCar.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tabs\FrmReturnCarCancel.resx">
+      <DependentUpon>FrmReturnCarCancel.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Side Form\ShowRentedVehicle.resx">
+      <DependentUpon>ShowRentedVehicle.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tabs\FrmReturnCarSettings.resx">
+      <DependentUpon>FrmReturnCarSettings.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tabs\frmTransition.resx">
+      <DependentUpon>frmTransition.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login\LoadingScreen.resx">
+      <DependentUpon>LoadingScreen.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login\LoginForm.resx">
+      <DependentUpon>LoginForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tabs\FrmVehicles.resx">
+      <DependentUpon>FrmVehicles.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tabs\FrmVehiclesFind.resx">
+      <DependentUpon>FrmVehiclesFind.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tabs\NewRentalCustomer.resx">
+      <DependentUpon>NewRentalCustomer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tabs\NewRentalVehicle.resx">
+      <DependentUpon>NewRentalVehicle.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tabs\RentalDetails.resx">
+      <DependentUpon>RentalDetails.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User Dashboard\ActiveSideBar.resx">
+      <DependentUpon>ActiveSideBar.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User Dashboard\Client.resx">
+      <DependentUpon>Client.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User Dashboard\Main.resx">
+      <DependentUpon>Main.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User Dashboard\Settings.resx">
+      <DependentUpon>Settings.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User Dashboard\SettingsAdmin.resx">
+      <DependentUpon>SettingsAdmin.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User Dashboard\SettingsTabAccount.resx">
+      <DependentUpon>SettingsTabAccount.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User Dashboard\SettingsTabBackup.resx">
+      <DependentUpon>SettingsTabBackup.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User Dashboard\SettingsTabLoginAttempts.resx">
+      <DependentUpon>SettingsTabLoginAttempts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User Dashboard\SettingsTabLogs.resx">
+      <DependentUpon>SettingsTabLogs.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User Dashboard\TermsAndConditions.resx">
+      <DependentUpon>TermsAndConditions.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="CarRentalDataSet.xsc">
+      <DependentUpon>CarRentalDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="CarRentalDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>CarRentalDataSet.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="CarRentalDataSet.xss">
+      <DependentUpon>CarRentalDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="ClassDiagram1.cd" />
+    <None Include="DataSet.xsc">
+      <DependentUpon>DataSet.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSet.xss">
+      <DependentUpon>DataSet.xsd</DependentUpon>
+    </None>
+    <None Include="My Project\app.manifest" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>PublicSettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Report\ReportDataset.xsc">
+      <DependentUpon>ReportDataset.xsd</DependentUpon>
+    </None>
+    <None Include="Report\ReportDataset.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>ReportDataset.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Report\ReportDataset.xss">
+      <DependentUpon>ReportDataset.xsd</DependentUpon>
+    </None>
+    <None Include="WindowsApplication1_TemporaryKey.pfx" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DCSA.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets\password-hide.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets\password-show.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets\background-image.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.0,Profile=Client">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4 Client Profile %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Sql.Server.Express.10.0">
+      <Visible>False</Visible>
+      <ProductName>SQL Server 2008 Express</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.4.5">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 4.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets\car.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets\car-rent.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets\car-rental.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets\return.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets\customer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets\CM_Transparent.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets\settings-animated-icon.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets\right-arrow-animated.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="CmRentals.ico" />
+    <None Include="Assets\x-close.png" />
+    <None Include="Resources\no_image.jpg" />
+    <None Include="Assets\settings-animated-icon-fast.gif" />
+    <None Include="Assets\settings-icon.png" />
+    <None Include="Assets\report.png" />
+    <None Include="Assets\dashboard.png" />
+    <None Include="Assets\Rotate_Icon.png" />
+    <None Include="Assets\Rotate_Icon_inverted.png" />
+    <None Include="Assets\burger-menu-icon.png" />
+    <None Include="Assets\burger-menu-icon-inverted.png" />
+    <None Include="Assets\Cmrental.png" />
+    <None Include="Assets\recycle-bin.png" />
+    <None Include="Assets\barcode-scan.gif" />
+    <None Include="Assets\barcode-scan-fast.gif" />
+    <None Include="Assets\Front-Template.png" />
+    <None Include="Assets\Back-Template.png" />
+    <None Include="Assets\Notification.png" />
+    <None Include="Assets\Block-Notification.png" />
+    <Content Include="Assets\Settings Icon.jpg" />
+    <None Include="Assets\user.png" />
+    <None Include="Assets\settings-animated-icon-fast.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Database\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

@@ -1,0 +1,180 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="GunaLabel18.Text" xml:space="preserve">
+    <value>• CM Bigbike &amp;&amp; Car Rental will not be liable for delays or failures to deliver rental services that arise from the constraining acts
+ of higher powers that are not limited to natural catastrophes or government restrictions.
+</value>
+  </data>
+  <data name="GunaLabel17.Text" xml:space="preserve">
+    <value>• The Car Rental Management System was created for internal use only by CM Bigbike &amp;&amp; Car Rental admin and staff. 
+• System data may not be accessed, modified, or duplicated illegally. Staff must also maintain confidentiality and 
+comply with rules of the company regarding customer and vehicle information.
+</value>
+  </data>
+  <data name="GunaLabel16.Text" xml:space="preserve">
+    <value>• Cancellations which are done at least 24 hours in advance of the scheduled rental may be eligible for a refund or rescheduling.
+• Failure to pick up the reserved vehicle without prior notice may forfeit the reservation fee. 
+• Refunds may be approved at management's discretion. 
+</value>
+  </data>
+  <data name="GunaLabel15.Text" xml:space="preserve">
+    <value>• The Car Rental Management System stores customer information such as identification, contact numbers, 
+and transaction history in a secure environment.
+• All data collected are used voluntarily for rental operation and record management purposes and 
+shall not be shared without customer consent according to the Data Privacy Act of 2012 (RA 10173).</value>
+  </data>
+  <data name="GunaLabel8.Text" xml:space="preserve">
+    <value>• Any damage, loss, or incident caused to the rented vehicle during the rental period will become the liability of the customer.
+• In case of accidents, the renter must notify CM Bigbike &amp;&amp; Car Rental immediately and submit a police report.
+• Negligence or misuse will be billed to the renter for the repair of the vehicle.
+</value>
+  </data>
+  <data name="GunaLabel9.Text" xml:space="preserve">
+    <value>• Vehicles should be returned on or before the return date and time stipulated.
+• The late return will incur charge per hour or day.
+• The customer shall return the vehicle with the same amount of fuel and with the same cleanliness level when it's rented.
+</value>
+  </data>
+  <data name="GunaLabel10.Text" xml:space="preserve">
+    <value>• The rented car must be used for lawful and personal purposes only.
+• The customer is responsible for maintaining the vehicle’s condition throughout the rental period.
+• The vehicle should never be modified without permission; reckless driving and participation in racing is strictly prohibited.
+• The car should not be driven outside the specified areas or beyond the Philippine territory without prior reference.
+</value>
+  </data>
+  <data name="GunaLabel11.Text" xml:space="preserve">
+    <value>• Reservations can only be done using the official platform of the company for booking or walk-in.
+• A safety deposit may be required before a vehicle is released to the client.
+• Payments can be made in the form of cash.
+• All rental fees must be paid in full before or upon vehicle pick-up.
+</value>
+  </data>
+  <data name="GunaLabel12.Text" xml:space="preserve">
+    <value>The following are the Terms and Conditions under which the usage policies, obligations, 
+and responsibilities concerning the Car Rental Management System along with 
+the vehicle rental services of CM Bigbike &amp;&amp; Car Rental have been set down by the company to customers.
+</value>
+  </data>
+  <data name="GunaLabel13.Text" xml:space="preserve">
+    <value>• The first thing that one must do to rent a vehicle is to show a valid driver's license and government ID, and must be 21 years or older.
+• Only those who are mentioned in the rental agreement are allowed to drive the rented vehicle.
+</value>
+  </data>
+</root>

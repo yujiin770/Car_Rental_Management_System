@@ -1,0 +1,759 @@
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.config
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\bin\Debug\MessagingToolkit.QRCode.dll
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCarsCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomerCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmQR.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Resources.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmCustomers.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmNewRental.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReports.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmTransition.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoadingScreen.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoginForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehicles.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalCustomer.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.RentalDetails.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ActiveSideBar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Client.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Main.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Settings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbproj.GenerateResource.Cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TrustInfo.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.47\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.config
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\bin\Debug\MessagingToolkit.QRCode.dll
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCarsCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomerCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmQR.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.test.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Resources.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmCustomers.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmNewRental.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReports.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmTransition.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoadingScreen.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoginForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehicles.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalCustomer.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.RentalDetails.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ActiveSideBar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Client.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Main.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Settings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbproj.GenerateResource.Cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TrustInfo.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\ARMS v0.55\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.config
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\bin\Debug\MessagingToolkit.QRCode.dll
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCarsCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomerCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmQR.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.test.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Resources.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmCustomers.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmNewRental.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReports.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmTransition.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoadingScreen.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoginForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehicles.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalCustomer.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.RentalDetails.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ActiveSideBar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Client.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Main.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Settings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbproj.GenerateResource.Cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TrustInfo.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.config
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\bin\Debug\MessagingToolkit.QRCode.dll
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCarsCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomerCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmQR.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.test.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Resources.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.CrystalForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmCustomers.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmNewRental.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReports.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarSettings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmTransition.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoadingScreen.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoginForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehicles.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalCustomer.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.RentalDetails.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ActiveSideBar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Client.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Main.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Settings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbproj.GenerateResource.Cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TrustInfo.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.75\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.config
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\bin\Debug\MessagingToolkit.QRCode.dll
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCarsCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomerCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ForgotPassword.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmQR.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.test.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Resources.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.CrystalForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmDashboard.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmNewRental.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReports.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmRecycleBin.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarDamage.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarSettings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmTransition.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoadingScreen.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoginForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehicles.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalCustomer.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.RentalDetails.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ActiveSideBar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Client.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Main.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Settings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsAdmin.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabAccount.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLoginAttempts.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLogs.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TermsAndConditions.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbproj.GenerateResource.Cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TrustInfo.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v0.9\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomers2.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.config
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.xml
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.pdb
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.manifest
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.application
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\bin\Debug\Guna.UI.dll
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\bin\Debug\Guna.UI2.dll
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbprojResolveAssemblyReference.cache
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCarsCRUD.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomerCRUD.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ForgotPassword.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmQR.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.test.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Resources.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.CrystalForm.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomers2.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmDashboard.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmNewRental.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReports.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmRecycleBin.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCar.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarDamage.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarSettings.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmTransition.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoadingScreen.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoginForm.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehicles.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalCustomer.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalVehicle.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.RentalDetails.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ActiveSideBar.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Client.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Main.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Settings.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsAdmin.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabAccount.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLoginAttempts.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLogs.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TermsAndConditions.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbproj.GenerateResource.Cache
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TrustInfo.xml
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe.manifest
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v1.2\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.config
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\bin\Debug\MessagingToolkit.QRCode.dll
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCarsCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomerCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ForgotPassword.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmQR.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.test.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Resources.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.CrystalForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomers2.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmDashboard.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmNewRental.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReports.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmRecycleBin.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarDamage.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarSettings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmTransition.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoadingScreen.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoginForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehicles.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalCustomer.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.RentalDetails.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ActiveSideBar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Client.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Main.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Settings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsAdmin.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabAccount.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLoginAttempts.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLogs.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TermsAndConditions.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbproj.GenerateResource.Cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TrustInfo.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.21\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarCancel.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.config
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\bin\Debug\MessagingToolkit.QRCode.dll
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCarsCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomerCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ForgotPassword.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmQR.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.test.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Resources.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.CrystalForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomer2Find.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomers2.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmDashboard.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmNewRental.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReports.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmRecycleBin.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarCancel.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarDamage.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarSettings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmTransition.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoadingScreen.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoginForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehicles.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehiclesFind.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalCustomer.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.RentalDetails.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ActiveSideBar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Client.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Main.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Settings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsAdmin.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabAccount.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabBackup.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLoginAttempts.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLogs.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TermsAndConditions.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbproj.GenerateResource.Cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TrustInfo.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ScanSuccess.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowFace.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowID.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.4\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowRentedVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.config
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\bin\Debug\MessagingToolkit.QRCode.dll
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbprojResolveAssemblyReference.cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCarsCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomerCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ForgotPassword.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmQR.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.test.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ScanSuccess.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowFace.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowID.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Resources.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.CrystalForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomer2Find.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomers2.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmDashboard.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmNewRental.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReports.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmRecycleBin.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarCancel.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowRentedVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarSettings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmTransition.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoadingScreen.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoginForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehicles.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehiclesFind.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalCustomer.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.RentalDetails.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ActiveSideBar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Client.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Main.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Settings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsAdmin.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabAccount.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabBackup.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLoginAttempts.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLogs.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TermsAndConditions.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbproj.GenerateResource.Cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TrustInfo.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.config
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\bin\Debug\MessagingToolkit.QRCode.dll
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbprojResolveAssemblyReference.cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCarsCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomerCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ForgotPassword.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmQR.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.test.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ScanSuccess.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowFace.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowID.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Resources.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.CrystalForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomer2Find.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomers2.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmDashboard.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmNewRental.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReports.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmRecycleBin.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarCancel.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowRentedVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarSettings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmTransition.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoadingScreen.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoginForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehicles.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehiclesFind.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalCustomer.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.RentalDetails.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ActiveSideBar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Client.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Main.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Settings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsAdmin.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabAccount.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabBackup.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLoginAttempts.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLogs.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TermsAndConditions.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbproj.GenerateResource.Cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TrustInfo.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.config
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\bin\Debug\MessagingToolkit.QRCode.dll
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbprojResolveAssemblyReference.cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCarsCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomerCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ForgotPassword.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmQR.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.test.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ScanSuccess.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowFace.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowID.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Resources.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.CrystalForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomer2Find.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomers2.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmDashboard.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmNewRental.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReports.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmRecycleBin.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarCancel.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowRentedVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarSettings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmTransition.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoadingScreen.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoginForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehicles.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehiclesFind.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalCustomer.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.RentalDetails.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ActiveSideBar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Client.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Main.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Settings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsAdmin.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabAccount.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabBackup.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLoginAttempts.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLogs.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TermsAndConditions.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbproj.GenerateResource.Cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TrustInfo.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.7 - Copy - Copy\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.config
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\bin\Debug\MessagingToolkit.QRCode.dll
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbprojResolveAssemblyReference.cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCarsCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomerCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ForgotPassword.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmQR.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.test.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ScanSuccess.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowFace.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowID.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Resources.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.CrystalForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomer2Find.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomers2.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmDashboard.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmNewRental.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReports.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmRecycleBin.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarCancel.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowRentedVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarSettings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmTransition.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoadingScreen.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoginForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehicles.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehiclesFind.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalCustomer.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.RentalDetails.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ActiveSideBar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Client.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Main.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Settings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsAdmin.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabAccount.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabBackup.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLoginAttempts.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLogs.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TermsAndConditions.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbproj.GenerateResource.Cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TrustInfo.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.8\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.config
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\bin\Debug\MessagingToolkit.QRCode.dll
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbprojResolveAssemblyReference.cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCarsCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomerCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ForgotPassword.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmQR.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.test.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ScanSuccess.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowFace.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowID.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Resources.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomer2Find.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomers2.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmDashboard.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmNewRental.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReports.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmRecycleBin.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarCancel.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowRentedVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarSettings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmTransition.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoadingScreen.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoginForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehicles.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehiclesFind.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalCustomer.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.RentalDetails.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ActiveSideBar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Client.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Main.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Settings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsAdmin.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabAccount.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabBackup.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLoginAttempts.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLogs.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TermsAndConditions.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbproj.GenerateResource.Cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TrustInfo.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v1.82\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.config
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\bin\Debug\MessagingToolkit.QRCode.dll
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbprojResolveAssemblyReference.cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCarsCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomerCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ForgotPassword.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmQR.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.test.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ScanSuccess.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowFace.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowID.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Resources.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomer2Find.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomers2.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmDashboard.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmNewRental.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReports.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmRecycleBin.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarCancel.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowRentedVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarSettings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmTransition.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoadingScreen.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoginForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehicles.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehiclesFind.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalCustomer.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.RentalDetails.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ActiveSideBar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Client.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Main.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Settings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsAdmin.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabAccount.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabBackup.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLoginAttempts.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLogs.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TermsAndConditions.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbproj.GenerateResource.Cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TrustInfo.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.0\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.config
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\bin\Debug\MessagingToolkit.QRCode.dll
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbprojResolveAssemblyReference.cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCarsCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomerCRUD.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ForgotPassword.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmQR.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.test.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ScanSuccess.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowFace.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowID.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Resources.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomer2Find.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomers2.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmDashboard.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmNewRental.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReports.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmRecycleBin.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarCancel.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowRentedVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarSettings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmTransition.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoadingScreen.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoginForm.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehicles.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehiclesFind.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalCustomer.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalVehicle.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.RentalDetails.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ActiveSideBar.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Client.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Main.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Settings.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsAdmin.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabAccount.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabBackup.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLoginAttempts.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLogs.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TermsAndConditions.resources
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbproj.GenerateResource.Cache
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TrustInfo.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe.manifest
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.application
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.xml
+C:\Users\adria\Desktop\3rd_Year\Integ\PROJECT\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.pdb
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.config
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe.manifest
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.application
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\bin\Debug\Guna.UI.dll
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\bin\Debug\Guna.UI2.dll
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbprojResolveAssemblyReference.cache
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCarsCRUD.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomerCRUD.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ForgotPassword.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmQR.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.test.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ScanSuccess.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowFace.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowID.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowVehicle.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Resources.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomer2Find.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmCustomers2.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmDashboard.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmNewRental.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReports.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmRecycleBin.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCar.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarCancel.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ShowRentedVehicle.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmReturnCarSettings.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.frmTransition.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoadingScreen.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.LoginForm.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehicles.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.FrmVehiclesFind.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalCustomer.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.NewRentalVehicle.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.RentalDetails.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.ActiveSideBar.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Client.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Main.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Settings.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsAdmin.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabAccount.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabBackup.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLoginAttempts.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.SettingsTabLogs.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TermsAndConditions.resources
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\Automotive Rental Management System.vbproj.GenerateResource.Cache
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.TrustInfo.xml
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe.manifest
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.application
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.xml
+C:\Users\Ellaine Almira\OneDrive\Desktop\~ARMS v2.05\ARMS\WindowsApplication1\obj\x86\Debug\WindowsApplication1.pdb

@@ -1,0 +1,176 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="WindowsApplication1.FrmCarsCRUD" Collapsed="true">
+    <Position X="4" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QiKgQAABJCiBACQQIPyLIAACACEAvgAAAoAxAgSJAQY=</HashCode>
+      <FileName>CRUDForm\FrmCarsCRUD.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WindowsApplication1.FrmCustomerCRUD" Collapsed="true">
+    <Position X="5.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QyKgQEAAJCCDACAQIPyLIAACACEAvoggAgBREATBAYY=</HashCode>
+      <FileName>CRUDForm\FrmCustomerCRUD.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WindowsApplication1.frmQR" Collapsed="true">
+    <Position X="4" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAAAQACAAABAAAACAAAACAAAAQAEAAAQAAAABAAA=</HashCode>
+      <FileName>Login\frmQR.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WindowsApplication1.LoadingScreen" Collapsed="true">
+    <Position X="4" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAIAIAACAAIAEAAACAAAACCAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Login\LoadingScreen.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WindowsApplication1.LoginForm" Collapsed="true">
+    <Position X="5.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>SXLKAiMhUCCKBGAgiFKJJAAikC0gXicCBAA0IKQBoCA=</HashCode>
+      <FileName>Login\LoginForm.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WindowsApplication1.frmCustomers" Collapsed="true">
+    <Position X="7.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAECAAAAAgIADAAAQCAFAAAAAAAIAAAAwAAAA=</HashCode>
+      <FileName>Tabs\frmCustomers.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WindowsApplication1.frmDashboard" Collapsed="true">
+    <Position X="0.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAAAAAAAkCAAgAAAAACCAAAigEAATAMAAECAAAgAAAQ=</HashCode>
+      <FileName>Tabs\frmDashboard.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WindowsApplication1.FrmNewRental" Collapsed="true">
+    <Position X="2.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAECAAAAAAAADIAAACQHC/AAAAAAAQEAAQAAQ=</HashCode>
+      <FileName>Tabs\FrmNewRental.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WindowsApplication1.FrmReports" Collapsed="true">
+    <Position X="5.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>KAAAAAAAECAAAAAAAADiAAACQECBCAAAAIBQAAAAAQQ=</HashCode>
+      <FileName>Tabs\FrmReports.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WindowsApplication1.FrmReturnCar" Collapsed="true">
+    <Position X="7.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAECAAAAAAAADAAAAiAEBwQAIAAAAQAAYAAAQ=</HashCode>
+      <FileName>Tabs\FrmReturnCar.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WindowsApplication1.frmTransition" Collapsed="true">
+    <Position X="0.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAgAACAAAAAAAACAAAACAAAAQAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Tabs\frmTransition.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WindowsApplication1.FrmVehicles" Collapsed="true">
+    <Position X="2.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AACAAAAAlCAAAAQAAADAAAACAHAAAAAAAAAAAAwAAAQ=</HashCode>
+      <FileName>Tabs\FrmVehicles.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WindowsApplication1.NewRentalCustomer" Collapsed="true">
+    <Position X="4" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CAAAAAEAECAAAAIAAACAAAACQDn/AAAAAoAQECFAAAA=</HashCode>
+      <FileName>Tabs\NewRentalCustomer.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WindowsApplication1.NewRentalVehicle" Collapsed="true">
+    <Position X="5.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAECAAAAIAAACAAAACAAjiAAAAAEAQECBAAAA=</HashCode>
+      <FileName>Tabs\NewRentalVehicle.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WindowsApplication1.RentalDetails" Collapsed="true">
+    <Position X="7.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAACAAAACAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Tabs\RentalDetails.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WindowsApplication1.ActiveSideBar" Collapsed="true">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAEQIABQCCjSBWIAgDABAEKABAICAAASAAAgAACBAA=</HashCode>
+      <FileName>User Dashboard\ActiveSideBar.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WindowsApplication1.Client" Collapsed="true">
+    <Position X="2.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AwIASAQBACCDBCQQAPzLIAECgAHAPIIkAoBgGiSdAZA=</HashCode>
+      <FileName>User Dashboard\Client.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WindowsApplication1.Main" Collapsed="true">
+    <Position X="7.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>RACHQIgBeCijTCUJBpLIJAEanHAIXgEAXECSgAAKBAA=</HashCode>
+      <FileName>User Dashboard\Main.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WindowsApplication1.My.MyApplication" Collapsed="true">
+    <Position X="0.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WindowsApplication1.My.MySettings" Collapsed="true">
+    <Position X="2.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAQAABAAIAAABAABAAAAAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Module Name="WindowsApplication1.Connection" Collapsed="true">
+    <Position X="0.5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAEAAAAAAIEAABAAAQIAAAAEAABAAAIAAAACAAAA=</HashCode>
+      <FileName>Module\Connection.vb</FileName>
+    </TypeIdentifier>
+  </Module>
+  <Module Name="WindowsApplication1.LoginModule" Collapsed="true">
+    <Position X="2.25" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAEQQAAAAAAAAAEAADBAACAAAAQgA=</HashCode>
+      <FileName>Module\LoginModule.vb</FileName>
+    </TypeIdentifier>
+  </Module>
+  <Module Name="WindowsApplication1.SidebarHelper" Collapsed="true">
+    <Position X="5.75" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAABAA=</HashCode>
+      <FileName>Module\SidebarHelper.vb</FileName>
+    </TypeIdentifier>
+  </Module>
+  <Module Name="WindowsApplication1.Utilities" Collapsed="true">
+    <Position X="7.5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACAAUAAAAQAAAAIABAAAAAQAAgAAAAEAAEAAQAAAABA=</HashCode>
+      <FileName>Module\Utilities.vb</FileName>
+    </TypeIdentifier>
+  </Module>
+  <Module Name="WindowsApplication1.My.MySettingsProperty" Collapsed="true">
+    <Position X="4" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Module>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

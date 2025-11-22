@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="ReportDataset" targetNamespace="http://tempuri.org/ReportDataset.xsd" xmlns:mstns="http://tempuri.org/ReportDataset.xsd" xmlns="http://tempuri.org/ReportDataset.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="ReportDataset" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="ReportDataset" msprop:Generator_UserDSName="ReportDataset">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="RevenueReport" msprop:Generator_TableClassName="RevenueReportDataTable" msprop:Generator_TableVarName="tableRevenueReport" msprop:Generator_TablePropName="RevenueReport" msprop:Generator_RowDeletingName="RevenueReportRowDeleting" msprop:Generator_RowChangingName="RevenueReportRowChanging" msprop:Generator_RowEvHandlerName="RevenueReportRowChangeEventHandler" msprop:Generator_RowDeletedName="RevenueReportRowDeleted" msprop:Generator_UserTableName="RevenueReport" msprop:Generator_RowChangedName="RevenueReportRowChanged" msprop:Generator_RowEvArgName="RevenueReportRowChangeEvent" msprop:Generator_RowClassName="RevenueReportRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Return_x0020_Date" msprop:Generator_ColumnVarNameInTable="columnReturn_Date" msprop:Generator_ColumnPropNameInRow="Return_Date" msprop:Generator_ColumnPropNameInTable="Return_DateColumn" msprop:Generator_UserColumnName="Return Date" type="xs:string" minOccurs="0" />
+              <xs:element name="Total_x0020_Revenue" msprop:Generator_ColumnVarNameInTable="columnTotal_Revenue" msprop:Generator_ColumnPropNameInRow="Total_Revenue" msprop:Generator_ColumnPropNameInTable="Total_RevenueColumn" msprop:Generator_UserColumnName="Total Revenue" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

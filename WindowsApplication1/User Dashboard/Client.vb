@@ -1,0 +1,34 @@
+﻿Public Class Client
+
+    Private Sub closeButton_Click(ByVal sender As System.Object, ByVal e As System.EventArgs)
+        Me.Close()
+    End Sub
+
+
+    ' ---------- Drag window ----------
+    Private isDragging As Boolean = False
+    Private offset As Point
+
+    Private Sub windowControl_MouseDown(ByVal sender As System.Object, ByVal e As System.Windows.Forms.MouseEventArgs) Handles windowControl.MouseDown
+        If e.Button = MouseButtons.Left Then
+            isDragging = True
+            Dim control As Control = CType(sender, Control)
+            Dim screenPos As Point = control.PointToScreen(e.Location)
+            offset = New Point(screenPos.X - Me.Left, screenPos.Y - Me.Top)
+        End If
+    End Sub
+
+    Private Sub windowControl_MouseMove(ByVal sender As System.Object, ByVal e As System.Windows.Forms.MouseEventArgs) Handles windowControl.MouseMove
+        If isDragging Then
+            Me.Left = Cursor.Position.X - offset.X
+            Me.Top = Cursor.Position.Y - offset.Y
+        End If
+    End Sub
+
+    Private Sub windowControl_MouseUp(ByVal sender As System.Object, ByVal e As System.Windows.Forms.MouseEventArgs) Handles windowControl.MouseUp
+        If e.Button = MouseButtons.Left Then
+            isDragging = False
+        End If
+    End Sub
+
+End Class
